@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Sorry — I fainted when the killer was revealed. Even a router needs a minute to process a twist like that.";
+  "Sorry — I saw the killer's face and all my lights went out. Even a router needs a minute to process a twist like that.";
 
 // The bounty caps the line at 200 characters; refuse to emit an over-long one.
 if (line.length > 200) {
